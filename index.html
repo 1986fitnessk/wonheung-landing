@@ -365,6 +365,19 @@
 .reel .facility-video{margin:0;justify-self:center;width:min(100%,42svh,414px);border:0;border-radius:16px}
 .reel .facility-video video{height:auto;aspect-ratio:9/16;object-fit:contain}
 @media(max-width:720px){.chapters .reel{grid-template-columns:1fr;gap:22px}.reel .eyebrow{margin-bottom:12px}.reel .facility-video{width:min(100%,42svh,390px)}}
+/* Keep labels intact and give the copy the full width on small screens. */
+.chapters .principle>span,.chapters .training-flow strong,.chapters .continuity-track span{white-space:nowrap;overflow-wrap:normal;line-height:1.3}
+.chapters .principle:hover{padding-left:0}
+.chapters :is(h2,h3,.eyebrow),.bar,.chapters .strip,.info,summary{word-break:keep-all;overflow-wrap:normal}
+@media(max-width:760px){
+ .chapters .principle{grid-template-columns:minmax(0,1fr);gap:6px;padding:22px 0}
+ .chapters .principle>span{letter-spacing:.11em;font-weight:600;color:#79604f;margin-bottom:3px}
+ .chapters .principle h3{font-size:20px;line-height:1.35}
+ .chapters .principle p{grid-column:1;text-wrap:pretty}
+ .chapters .training-flow li{grid-template-columns:32px minmax(0,1fr);gap:6px 8px}
+ .chapters .training-flow p{margin-top:0}
+ .chapters :is(.continuity-track,.training-flow) span{font-size:12px}
+}
 </style></head>
 <body>
   <a class="skip-link" href="#main">본문으로 바로가기</a>
@@ -656,7 +669,7 @@
           <details id="faq-6"><summary>삼송·도래울에서 방문할 때 목적지는 어디로 설정하나요?<span aria-hidden="true">+</span></summary><p>지도에 1986피트니스 원흥점 또는 삼송로 12 반도유스퀘어를 입력하세요. 출발 위치에 따라 이동 경로와 소요시간이 달라집니다.</p></details>
           <details id="faq-16"><summary>원흥역에서 걸어갈 때 경로는 어떻게 확인하나요?<span aria-hidden="true">+</span></summary><p>네이버 지도에서 1986피트니스 원흥점 또는 삼송로 12 반도유스퀘어를 검색한 뒤, 출발 위치를 원흥역으로 설정하고 도보 경로를 선택해 주세요. 목적지는 반도유스퀘어 10층입니다. 이용 출구와 출발 위치에 따라 경로 및 소요시간이 달라질 수 있습니다.</p></details>
           <details id="faq-7"><summary>주차는 어디에 하고, 몇 시간 지원받을 수 있나요?<span aria-hidden="true">+</span></summary><p>반도유스퀘어 건물 주차장을 이용할 수 있으며 최대 2시간 주차를 지원합니다. 주차 후 센터에서 차량 등록 방법을 확인해 주세요. 지원 시간을 초과하는 경우의 요금과 정산 방법은 건물 주차 안내를 확인해 주세요.</p></details>
-          <details id="faq-8"><summary>영업시간과 정기휴무는 언제인가요?<span aria-hidden="true">+</span></summary><p>평일 06:00~23:00, 주말·공휴일 07:00~21:00에 운영합니다. 매월 둘째 일요일과 신정, 설날·추석 당일은 휴관합니다. 임시 휴무나 변경 사항은 방문 전 네이버 플레이스 소식 또는 센터에 확인해 주세요.</p></details>
+          <details id="faq-8"><summary>영업시간과 정기휴무는 언제인가요?<span aria-hidden="true">+</span></summary><p>평일 <span style="white-space:nowrap">06:00~23:00</span>, <span style="white-space:nowrap">주말·공휴일</span> <span style="white-space:nowrap">07:00~21:00</span>에 운영합니다. 매월 둘째 일요일과 신정, <span style="white-space:nowrap">설날·추석</span> 당일은 휴관합니다. 임시 휴무나 변경 사항은 방문 전 네이버 플레이스 소식 또는 센터에 확인해 주세요.</p></details>
           <details id="faq-9"><summary>운동 후 개별 샤워가 가능한가요?<span aria-hidden="true">+</span></summary><p>개별 샤워부스와 샤워용품을 갖추고 있습니다. 개인적으로 필요한 세면도구는 준비해 주세요.</p></details>
           <details id="faq-15"><summary>원흥역 헬스장 시설과 공간 구성은 어떤가요?<span aria-hidden="true">+</span></summary><p>1986피트니스 원흥점에는 웨이트 머신, 프리웨이트, 유산소 운동 공간과 라커룸, 개별 샤워부스가 있습니다. 상담과 관리를 위한 Private Care 공간도 운영합니다. 이 페이지의 시설 사진과 영상을 통해 공간 구성을 확인할 수 있습니다.</p></details>
           <details id="faq-10"><summary>회원권과 PT 가격은 어디에서 확인하나요?<span aria-hidden="true">+</span></summary><p>현재 상품과 이용 기간, 포함 서비스에 따른 금액은 네이버 예약 또는 방문 상담에서 확인해 주세요.</p></details>
@@ -673,7 +686,7 @@
     <div class="footer-information"><p><a href="guide/">천천히 가까워지는 1986 ↗</a></p>
       <p data-site-address>경기 고양시 덕양구 삼송로 12 반도유스퀘어 10층 1986피트니스 원흥점</p>
       <p><a data-phone href="tel:0319651986" data-site-phone>031-965-1986</a><span aria-hidden="true"> · </span><a data-consultation-phone href="tel:01026979682">010-2697-9682</a></p>
-      <p><span data-site-weekday-hours>평일 06:00–23:00</span> / <span data-site-weekend-hours>주말·공휴일 07:00–21:00</span></p>
+      <p><span data-site-weekday-hours>평일 06:00–23:00</span> / <span data-site-weekend-hours><span style="white-space:nowrap">주말·공휴일</span> 07:00–21:00</span></p>
     </div>
     <p class="copyright">© 1986 FITNESS WONHEUNG</p>
   </footer>
