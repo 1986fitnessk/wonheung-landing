@@ -1,9 +1,9 @@
 window.SITE_CONFIG = {
   consultationUrl: "https://m.booking.naver.com/booking/12/bizes/603554/items/4925065",
   paymentUrl: "https://bmarket.broj.co.kr/groups/622976731",
-  talkUrl: "http://talk.naver.com/W40TZM",
+  talkUrl: "https://talk.naver.com/W40TZM",
   mapUrl: "https://map.naver.com/p/entry/place/1924563634",
-  kakaoUrl: "http://pf.kakao.com/_TAsAb",
+  kakaoUrl: "https://pf.kakao.com/_TAsAb",
   phone: "031-965-1986",
   consultationPhone: "010-2697-9682",
   address: "경기 고양시 덕양구 삼송로 12 반도유스퀘어 10층 1986피트니스 원흥점",
