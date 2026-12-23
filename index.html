@@ -359,7 +359,13 @@
   ]
 }</script>
   <script src="data/site-config.js?v=5" defer></script><script src="data/trainers.js?v=7" defer></script><script src="data/gallery.js?v=2" defer></script><script src="script.js?v=27" defer></script>
-<link rel="stylesheet" href="hub-9fbcc34e7e.css"></head>
+<link rel="stylesheet" href="hub-9fbcc34e7e.css"><style>
+.chapters .reel{display:grid;grid-template-columns:1fr minmax(0,1fr);gap:4vw;align-items:center;border-top:1px solid var(--dark-line);padding-top:clamp(32px,5vw,72px)}
+.reel h3{font-size:clamp(26px,3.6vw,54px);letter-spacing:-.06em;line-height:1.22;font-weight:550;margin:0;word-break:keep-all}
+.reel .facility-video{margin:0;justify-self:center;width:min(100%,42svh,414px);border:0;border-radius:16px}
+.reel .facility-video video{height:auto;aspect-ratio:9/16;object-fit:contain}
+@media(max-width:720px){.chapters .reel{grid-template-columns:1fr;gap:22px}.reel .eyebrow{margin-bottom:12px}.reel .facility-video{width:min(100%,42svh,390px)}}
+</style></head>
 <body>
   <a class="skip-link" href="#main">본문으로 바로가기</a>
   <div class="page-progress" aria-hidden="true"><span data-page-progress></span></div>
@@ -451,36 +457,16 @@
           </figure>
         </div>
       </div>
-      <div class="facility-archive" aria-labelledby="facility-archive-title">
-        <div class="facility-archive-head">
-          <div>
-            <p class="eyebrow">Real space archive</p>
-            <h3 id="facility-archive-title">공간별 시설 사진</h3>
-          </div>
-          <p>넓은 운동 공간부터 유산소 존, 프리웨이트 존, 라커룸과 프라이빗 케어 공간까지. 원본 구도가 잘리지 않도록 담았습니다.</p>
+      <div class="facility-archive reel" id="facility-archive-title" aria-labelledby="reel-heading">
+        <div class="reel-title">
+          <p class="eyebrow">WONHEUNG FILM　/　00:20</p>
+          <h3 id="reel-heading">영상으로 보는 원흥점</h3>
         </div>
         <figure class="facility-video">
-          <video autoplay muted loop playsinline controls preload="metadata" poster="assets/video/center-tour-poster.png" aria-label="회원들이 실제로 운동 중인 1986피트니스 원흥점 영상">
-            <source src="assets/video/center-tour-clean.mp4" type="video/mp4">
-            브라우저에서 영상을 재생할 수 없습니다.
+          <video muted loop playsinline controls preload="none" poster="assets/video/wonheung-reel.jpg" width="1080" height="1920" aria-label="1986피트니스 원흥점 소개 영상, 자막 포함" src="assets/video/wonheung-reel.mp4">
+            <a href="assets/video/wonheung-reel.mp4">원흥점 영상 보기</a>
           </video>
-          <figcaption><span>LIVE SPACE</span> 실제로 운동이 이어지는 원흥점의 하루</figcaption>
         </figure>
-        <div class="facility-rail" aria-label="1986피트니스 원흥점 시설 사진">
-          <figure class="facility-card"><img src="assets/facility/facility-003.jpeg" alt="자연광이 들어오는 다양한 웨이트 머신 공간" loading="lazy" decoding="async"><figcaption>머신 존 <span>01</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-004.jpeg" alt="여유로운 동선을 갖춘 웨이트 공간" loading="lazy" decoding="async"><figcaption>웨이트 동선 <span>02</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-005.jpeg" alt="여러 종류의 웨이트 머신이 배치된 운동 공간" loading="lazy" decoding="async"><figcaption>머신 라인 <span>03</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-007.jpeg" alt="레드 포인트 머신과 넓은 바닥 동선이 보이는 웨이트 존" loading="lazy" decoding="async"><figcaption>웨이트 존 <span>04</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-021.jpeg" alt="거울 앞에 다양한 웨이트 머신이 정돈된 원흥점 머신 존" loading="lazy" decoding="async"><figcaption>머신 존 <span>05</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-022.jpeg" alt="조명과 전면 거울이 설치된 원흥점 프리웨이트 공간" loading="lazy" decoding="async"><figcaption>프리웨이트 <span>06</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-023.jpeg" alt="통창과 다양한 근력 운동 기구가 보이는 원흥점 웨이트 플로어" loading="lazy" decoding="async"><figcaption>웨이트 플로어 <span>07</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-024.jpeg" alt="레드 프리미엄 머신이 배치된 원흥점 웨이트 공간" loading="lazy" decoding="async"><figcaption>프리미엄 머신 <span>08</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-008.jpeg" alt="케이블 머신과 거울이 배치된 운동 공간" loading="lazy" decoding="async"><figcaption>케이블 존 <span>09</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-009.jpeg" alt="운동 평가와 관리를 위한 프라이빗 케어 공간" loading="lazy" decoding="async"><figcaption>프라이빗 케어 <span>10</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-010.jpeg" alt="개인 라커와 개별 샤워 공간으로 이어지는 동선" loading="lazy" decoding="async"><figcaption>라커 및 샤워 동선 <span>11</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-011.jpeg" alt="칸막이 좌석이 마련된 편안한 상담 공간" loading="lazy" decoding="async"><figcaption>상담 공간 <span>12</span></figcaption></figure>
-          <figure class="facility-card"><img src="assets/facility/facility-012.jpeg" alt="밝고 넓은 라커룸 내부" loading="lazy" decoding="async"><figcaption>라커룸 <span>13</span></figcaption></figure>
-        </div>
       </div>
     </section>
 
