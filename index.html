@@ -378,6 +378,16 @@
  .chapters .training-flow p{margin-top:0}
  .chapters :is(.continuity-track,.training-flow) span{font-size:12px}
 }
+main .actions a,main .info>*{gap:8px;white-space:nowrap}
+main .slot-icon,main .info .slot-icon{display:inline-block;flex:none;font:normal 19px/1.2 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;letter-spacing:0}
+@media(max-width:680px){
+ main .actions a{gap:6px}
+ main .actions .slot-icon{font-size:17px}
+ main .info>*{flex-direction:column;gap:5px;min-height:56px}
+ main .info span:last-child{display:none}
+ main .info .slot-icon{font-size:21px}
+}
+@media(max-width:400px){main .actions a span:last-child{display:none}}
 </style></head>
 <body>
   <a class="skip-link" href="#main">본문으로 바로가기</a>
@@ -385,10 +395,10 @@
 
   <div id="top"></div><div class="bar"><a class="logo" href="#top">1986<span>FITNESS</span></a><nav><a href="#facility-archive-title">시설</a><a href="#training">PT</a><a href="https://wonheung-trainers.pages.dev/">트레이너</a><a href="#visit">방문 안내</a><a href="#faq-title">자주 묻는 질문</a></nav><div class="modes"><a aria-current="true" href="./">센터 소개</a><a aria-current="false" href="https://wonheung-membership-1986.pages.dev/">회원 서비스</a></div><button class="menu" aria-label="메뉴" aria-expanded="false">☰</button></div><main id="main"><div class="lead" id="hero-title">
    <div><small>GYM &amp; PERSONAL TRAINING</small><h1>1986피트니스 원흥점<em>.</em></h1><p>원흥역 · 반도유스퀘어 10층</p></div>
-   <div class="actions"><a href="https://m.booking.naver.com/booking/12/bizes/603554/items/4925065">방문 상담 예약 <span>↗</span></a><a href="https://wonheung-1986-fitness.zesty-ray-9816.chatgpt.site">3D로 둘러보기 <span>↗</span></a></div>
+   <div class="actions"><a href="https://m.booking.naver.com/booking/12/bizes/603554/items/4925065"><span class="slot-icon" aria-hidden="true">📅</span>방문 상담 예약 <span aria-hidden="true">↗</span></a><a href="https://wonheung-1986-fitness.zesty-ray-9816.chatgpt.site"><span class="slot-icon" aria-hidden="true">🧭</span>3D로 둘러보기 <span aria-hidden="true">↗</span></a></div>
   </div>
 <dialog id="player" aria-label="원흥점 시설 영상"><button>닫기 ×</button><video controls playsinline preload="none" poster="assets/video/center-tour-poster.png" src="assets/video/center-tour-clean.mp4"></video></dialog>
-  <div class="info"><button data-payment-open>회원권 가격 <span>↗</span></button><a href="#visit">위치 · 운영시간 <span>↓</span></a><button id="film">센터 영상 <span>▷</span></button></div>
+  <div class="info"><button data-payment-open><span class="slot-icon" aria-hidden="true">💳</span>회원권 가격 <span aria-hidden="true">↗</span></button><a href="#visit"><span class="slot-icon" aria-hidden="true">📍</span>위치 · 운영시간 <span aria-hidden="true">↓</span></a><button id="film"><span class="slot-icon" aria-hidden="true">🎬</span>센터 영상 <span aria-hidden="true">▷</span></button></div>
   <div class="hub-title"><h2>원흥점 둘러보기</h2><a href="https://wonheung-trainers.pages.dev/">트레이너 소개 ↗</a></div>
   <div class="chapters"><div class="spread"><div class="cinema"><img alt="창가 유산소 존" src="assets/facility/facility-002.jpeg" loading="lazy">
    <div class="strip"><output aria-live="polite">01　/　03　 창가 유산소 존</output><span></span><button aria-label="이전 사진">←</button><button aria-label="다음 사진">→</button></div>
